@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 60 次提交 · **地基线 · TOE-SYLVA**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/sylva-compile-baseline/commits/main) · **地基线 · TOE-SYLVA**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 **目的**：给 TOE-SYLVA 的 Lean 语料建一份**可复算的编译基线**，回答一个此前从未被诚实回答过的问题——
 
@@ -134,6 +134,6 @@ python scripts/syntax_sample.py     # Mathlib 依赖文件的分层抽样判定
 
 | 项目 | 关系 |
 |---|---|
-| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | CI 审计对象 |
+| [garden-meta-audit](https://github.com/YIMENGLAOSHI/garden-meta-audit) | CI 审计对象 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
