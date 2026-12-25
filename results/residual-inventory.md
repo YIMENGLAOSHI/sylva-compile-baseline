@@ -31,11 +31,7 @@
 
 ### C2 的证据片段
 ```
-| inputVar (i : ℕ          缺右括号
-wiring : List (Option (ℕ× ℕ)
-… = some (j, k) →j < i ∈k < i
-```
-（注意：这段一度被我错认成 `LowDepthLowerBound.lean` 的特征——见下节。）
+| inputVar (i : ℕ          缺右括号wiring : List (Option (ℕ× ℕ)… = some (j, k) →j < i ∈k < i```（注意：这段一度被我错认成 `LowDepthLowerBound.lean` 的特征——见下节。）
 
 ## 一处对上一轮说法的更正
 我上一轮称 `LowDepthLowerBound.lean` 是"字符丢失型损坏"。做完两类修复后它**诊断清零**，
